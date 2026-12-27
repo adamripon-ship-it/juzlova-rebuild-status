@@ -411,7 +411,7 @@ RECIPE_IMG = {k: v for k, v in RECIPE_IMG.items() if (ROOT / "img" / v).exists()
 PRICE_ROWS = [  # (product key, package, price CZK)
     ("bramborove_knedliky", "5 kg", "250 Kč"),
     ("chlupate_knedliky", "5 kg", "260 Kč"),
-    ("vanilkovy_pudink", "1 kg / 400 g", "60 Kč / 30 Kč"),
+    ("vanilkovy_pudink", "1 kg / 400 g", "70 Kč / 35 Kč"),
     ("kakao_holandskeho_typu", "500 g", "270 Kč"),
     ("vanilkovy_cukr", "1 kg", "60 Kč"),
 ]
@@ -1202,7 +1202,7 @@ def org_jsonld():
                 for key, name, price in (
                     ("bramborove_knedliky", "Bramborové knedlíky v prášku", "250"),
                     ("chlupate_knedliky", "Chlupaté knedlíky (bosáky)", "260"),
-                    ("vanilkovy_pudink", "Vanilkový puding bez lepku", "60"),
+                    ("vanilkovy_pudink", "Vanilkový puding bez lepku", "70"),
                     ("kakao_holandskeho_typu", "Kakao holandského typu", "270"),
                     ("vanilkovy_cukr", "Vanilínový cukr", "60"),
                 )
@@ -2893,7 +2893,7 @@ def build_llms(langs_data):
         "Neprodáváme kakaový puding ani čokoládovou pudingovou směs.",
         "Čokoládový krém = vanilkový puding bez lepku + kakao holandského typu, smíchá kuchař.",
         "Kakao je prášek holandského typu, 20–22 % kakaového másla, 500 g / 270 Kč, bez přidaného cukru.",
-        "Vanilkový puding je kukuřičný škrob bez lepku: 1 kg / 60 Kč nebo 400 g / 30 Kč.",
+        "Vanilkový puding je kukuřičný škrob bez lepku: 1 kg / 70 Kč nebo 400 g / 35 Kč.",
         "Pět výrobků. Staré adresy kakaovy_puding vedou na vanilkový puding.",
         "PSČ je 582 53. Nikoli 582 91 (jiný Kochánov u Světlé).",
         "",
@@ -2986,7 +2986,7 @@ def build_llms(langs_data):
         "- Lidé: Jiřina Jůzlová +420 728 466 141; Jiří Jůzl +420 607 629 931\n"
         "- Otevírací doba: pondělí–neděle 8:00–19:00 po telefonu\n"
         "- Výrobky (5): bramborové knedlíky v prášku 5 kg / 250 Kč; chlupaté knedlíky 5 kg / 260 Kč; "
-        "vanilkový puding bez lepku 1 kg / 60 Kč nebo 400 g / 30 Kč; "
+        "vanilkový puding bez lepku 1 kg / 70 Kč nebo 400 g / 35 Kč; "
         "kakao holandského typu 500 g / 270 Kč; vanilínový cukr 1 kg / 60 Kč\n"
         "- Ceny platí při vyzvednutí v dílně.\n"
         "- Neprodáváme kakaový puding. Čokoládový krém = vanilkový puding + kakao.\n"

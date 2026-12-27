@@ -3,7 +3,7 @@
 # Preisliste — Knödelmischung, Pudding, Kakao | Jůzlová
 
 - **URL:** `/de/preisliste/`
-- **Meta description:** Knödelmischung 5 kg / 250 CZK, rohe Knödel 260 CZK, glutenfreier Pudding 60 CZK/kg, Kakao 270 CZK/500 g, Vanillinzucker 60 CZK/kg. Preise bei Abholung.
+- **Meta description:** Knödelmischung 5 kg / 250 CZK, rohe Knödel 260 CZK, glutenfreier Pudding 70 CZK/kg, Kakao 270 CZK/500 g, Vanillinzucker 60 CZK/kg. Preise bei Abholung.
 
 ---
 
@@ -37,7 +37,7 @@ bei Abholung und Lieferung
 
 Packung: 1 kg / 400 g
 
-60 CZK / 30 CZK ≈ 2,50 € / 1 €
+70 CZK / 35 CZK ≈ 3 € / 1,50 €
 
 bei Abholung und Lieferung
 
@@ -71,8 +71,8 @@ Packung: 1 kg
 - 52 CZK/kg · für eine Saison oder für die Kantine
 - Glutenfreies Vanillepuddingpulver
 - 1 kg / 400 g
-- 60 CZK / 30 CZK ≈ 2,50 € / 1 €
-- 60 CZK/kg · etwa 2,40 CZK pro Pudding (40 g)
+- 70 CZK / 35 CZK ≈ 3 € / 1,50 €
+- 70 CZK/kg · etwa 2,80 CZK pro Pudding (40 g)
 - Kakaopulver holländischer Art
 - 500 g
 - 270 CZK ≈ 11 €

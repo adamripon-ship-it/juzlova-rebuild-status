@@ -3,7 +3,7 @@
 # Ceník knedlíků v prášku, pudingu a kakaa od výrobce | Jůzlová
 
 - **URL:** `/cenik/`
-- **Meta description:** Bramborové knedlíky 5 kg 250 Kč, chlupaté 260 Kč, puding bez lepku 60 Kč/kg, kakao 270 Kč/500 g, vanilínový cukr 60 Kč/kg. Ceny platí při vyzvednutí.
+- **Meta description:** Bramborové knedlíky 5 kg 250 Kč, chlupaté 260 Kč, puding bez lepku 70 Kč/kg, kakao 270 Kč/500 g, vanilínový cukr 60 Kč/kg. Ceny platí při vyzvednutí.
 
 ---
 
@@ -37,7 +37,7 @@ při vyzvednutí i rozvozu
 
 Balení: 1 kg / 400 g
 
-60 Kč / 30 Kč
+70 Kč / 35 Kč
 
 při vyzvednutí i rozvozu
 
@@ -71,8 +71,8 @@ Balení: 1 kg
 - 52 Kč/kg · na sezónu i pro jídelnu
 - Vanilkový puding bez lepku
 - 1 kg / 400 g
-- 60 Kč / 30 Kč
-- 60 Kč/kg · zhruba 2,40 Kč na jeden puding (40 g)
+- 70 Kč / 35 Kč
+- 70 Kč/kg · zhruba 2,80 Kč na jeden puding (40 g)
 - Kakao holandského typu
 - 500 g
 - 270 Kč

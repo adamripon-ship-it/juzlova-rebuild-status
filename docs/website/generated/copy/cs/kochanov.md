@@ -17,7 +17,7 @@ Kochánov 40, 582 53 je jediná dílna. Není to Kochánov u Světlé s PSČ 582
 
 ### Návštěva dílny
 
-Nejdřív zavolejte. Telefon bereme denně 8:00–19:00 včetně víkendů. Vyzvednutí je zdarma. Ceny 250 / 260 / 60 / 30 / 270 Kč platí tady v dílně.
+Nejdřív zavolejte. Telefon bereme denně 8:00–19:00 včetně víkendů. Vyzvednutí je zdarma. Ceny 250 / 260 / 70 / 35 / 270 Kč platí tady v dílně.
 
 Do Humpolce a Havlíčkova Brodu zboží dovezeme.
 

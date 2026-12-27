@@ -80,7 +80,7 @@ These are the owner's rules. Every page follows them.
 |---|---|
 | Potato dumpling mix | 5 kg / 250 Kč |
 | Raw-potato ("chlupaté") dumpling mix | 5 kg / 260 Kč |
-| Gluten-free vanilla pudding powder | 1 kg / 60 Kč · 400 g / 30 Kč |
+| Gluten-free vanilla pudding powder | 1 kg / 70 Kč · 400 g / 35 Kč |
 | Dutch-process cocoa | 500 g / 270 Kč |
 | Vanilla sugar | 1 kg / 60 Kč |
 

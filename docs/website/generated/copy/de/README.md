@@ -29,7 +29,7 @@
 | [Strapačky mit Kraut und Speck — Rezept \| Jůzlová](strapacky-mit-kraut-und-speck.md) | `/de/strapacky-mit-kraut-und-speck/` |
 | [Kartoffel-Quark-Knödel mit Erdbeeren — Rezept in 20 Minuten](topfenknoedel-mit-erdbeeren.md) | `/de/topfenknoedel-mit-erdbeeren/` |
 | [Vanillinzucker 1 kg / 60 CZK — Backen & Bestreuen \| Jůzlová](vanillinzucker.md) | `/de/vanillinzucker/` |
-| [Glutenfreies Vanillepuddingpulver 1 kg / 60 CZK \| Jůzlová](glutenfreies-vanillepuddingpulver.md) | `/de/glutenfreies-vanillepuddingpulver/` |
+| [Glutenfreies Vanillepuddingpulver 1 kg / 70 CZK \| Jůzlová](glutenfreies-vanillepuddingpulver.md) | `/de/glutenfreies-vanillepuddingpulver/` |
 | [Knödelmischung, Pudding & Kakao für Küchen \| Jůzlová](grosshandel.md) | `/de/grosshandel/` |
 | [Věnečky mit Vanillecreme und Rumguss — Rezept \| Jůzlová](brandteigkraenze-mit-vanillecreme.md) | `/de/brandteigkraenze-mit-vanillecreme/` |
 | [Tschechische Windbeutel mit Vanillecreme und Zuckerglasur — Rezept](windbeutel-mit-vanillecreme.md) | `/de/windbeutel-mit-vanillecreme/` |

@@ -25,7 +25,7 @@ In der Werkstatt, Kochánov 40, 582 53, oder in Humpolec nahe der Brauerei Berna
 
 *summary:* Gibt es Muster oder Verkostung?
 
-Nein. Sie bestellen fertige Packungen. Zum Ausprobieren gibt es den Pudding als 400-g-Packung für 30 Kč.
+Nein. Sie bestellen fertige Packungen. Zum Ausprobieren gibt es den Pudding als 400-g-Packung für 35 Kč.
 
 *summary:* Zahle ich im Voraus oder bei Übergabe?
 

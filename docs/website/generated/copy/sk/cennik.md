@@ -3,7 +3,7 @@
 # Cenník — knedle v prášku, puding, kakao od výrobcu | Jůzlová
 
 - **URL:** `/sk/cennik/`
-- **Meta description:** Zemiakové knedle 5 kg 250 Kč, chlpaté 260 Kč, puding bez lepku 60 Kč/kg, kakao 270 Kč/500 g, vanilínový cukor 60 Kč/kg. Ceny pri vyzdvihnutí v dielni.
+- **Meta description:** Zemiakové knedle 5 kg 250 Kč, chlpaté 260 Kč, puding bez lepku 70 Kč/kg, kakao 270 Kč/500 g, vanilínový cukor 60 Kč/kg. Ceny pri vyzdvihnutí v dielni.
 
 ---
 
@@ -37,7 +37,7 @@ pri vyzdvihnutí aj rozvoze
 
 Balenie: 1 kg / 400 g
 
-60 Kč / 30 Kč
+70 Kč / 35 Kč
 
 pri vyzdvihnutí aj rozvoze
 
@@ -71,8 +71,8 @@ Balenie: 1 kg
 - 52 Kč/kg · na sezónu aj pre jedáleň
 - Vanilkový puding bez lepku
 - 1 kg / 400 g
-- 60 Kč / 30 Kč
-- 60 Kč/kg · zhruba 2,40 Kč na jeden puding (40 g)
+- 70 Kč / 35 Kč
+- 70 Kč/kg · zhruba 2,80 Kč na jeden puding (40 g)
 - Kakao holandského typu
 - 500 g
 - 270 Kč

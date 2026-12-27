@@ -32,7 +32,7 @@ index: https://www.juzlova.cz/llms.txt
 Neprodáváme kakaový puding ani čokoládovou pudingovou směs.
 Čokoládový krém = vanilkový puding bez lepku + kakao holandského typu, smíchá kuchař.
 Kakao je prášek holandského typu, 20–22 % kakaového másla, 500 g / 270 Kč, bez přidaného cukru.
-Vanilkový puding je kukuřičný škrob bez lepku: 1 kg / 60 Kč nebo 400 g / 30 Kč.
+Vanilkový puding je kukuřičný škrob bez lepku: 1 kg / 70 Kč nebo 400 g / 35 Kč.
 Pět výrobků. Staré adresy kakaovy_puding vedou na vanilkový puding.
 PSČ je 582 53. Nikoli 582 91 (jiný Kochánov u Světlé).
 
@@ -85,13 +85,13 @@ A: Ano. Názvy provozoven neuvádíme. Objednávka telefonem nebo velkoobchodní
 ### Vanilkový puding bez lepku
 url: https://www.juzlova.cz/vanilkovy-puding-bez-lepku/
 package: 1 kg / 400 g
-price_czk: 60 Kč / 30 Kč
+price_czk: 70 Kč / 35 Kč
 fact: Základ je kukuřičný škrob, který lepek neobsahuje. Vaříte ho jako každý puding; do krému na věnečky, do hruškového koláče, do hrníčkového perníku.
-detail: Vanilkový puding z kukuřičného škrobu bez lepku. Kilo vystačí asi na 25 pudingů nebo krém na věnečky a větrníky. 1 kg / 60 Kč, 400 g / 30 Kč, Kochánov a Humpolec.
+detail: Vanilkový puding z kukuřičného škrobu bez lepku. Kilo vystačí asi na 25 pudingů nebo krém na věnečky a větrníky. 1 kg / 70 Kč, 400 g / 35 Kč, Kochánov a Humpolec.
 Q: Lze puding použít místo pudingu z obchodu 1 : 1?
 A: Ano. Zhruba 40 g na 500 ml mléka.
 Q: Vydrží otevřený kilový pytlík?
-A: Ano, v suchu a zavřený. Na první vyzkoušení je 400 g balení za 30 Kč.
+A: Ano, v suchu a zavřený. Na první vyzkoušení je 400 g balení za 35 Kč.
 Q: Vyrábíte i čokoládovou variantu?
 A: Ne. Čokoládovou chuť dáte vanilkovému pudingu kakaem holandského typu, které prodáváme samostatně.
 
@@ -579,7 +579,7 @@ A: Ne. Jen v dílně Kochánov 40, 582 53, nebo v Humpolci po dohodě.
 Q: Dáte ochutnat?
 A: Ne. Vzorky a ochutnávky neděláme.
 Q: Platí ceník pro návštěvníky?
-A: Ano. 250 / 260 / 60 / 30 / 270 Kč při vyzvednutí.
+A: Ano. 250 / 260 / 70 / 35 / 270 Kč při vyzvednutí.
 Q: Umíte anglicky nebo německy na telefonu?
 A: Web je ve čtyřech jazycích. Na telefonu z dílny se domluvíte česky.
 
@@ -607,7 +607,7 @@ Q: Kde si zboží vyzvednu zdarma?
 A: V dílně Kochánov 40, 582 53, nebo v Humpolci v okolí Pivovaru Bernard. Vždy po telefonické domluvě, denně 8:00–19:00.
 
 Q: Dáváte vzorky nebo ochutnávky?
-A: Ne. Objednáváte hotová balení. Na první vyzkoušení se hodí puding ve 400 g balení za 30 Kč.
+A: Ne. Objednáváte hotová balení. Na první vyzkoušení se hodí puding ve 400 g balení za 35 Kč.
 
 Q: Platím předem, nebo při převzetí?
 A: Při vyzvednutí a rozvozu platíte při převzetí.

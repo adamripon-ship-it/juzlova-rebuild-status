@@ -3,7 +3,7 @@
 # Price list — dumpling mix, pudding, cocoa | Jůzlová
 
 - **URL:** `/en/prices/`
-- **Meta description:** Dumpling mix 5 kg 250 CZK, raw-potato mix 260 CZK, gluten-free pudding 60 CZK/kg, cocoa 270 CZK/500 g, vanilla sugar 60 CZK/kg. Collect in Kochánov.
+- **Meta description:** Dumpling mix 5 kg 250 CZK, raw-potato mix 260 CZK, gluten-free pudding 70 CZK/kg, cocoa 270 CZK/500 g, vanilla sugar 60 CZK/kg. Collect in Kochánov.
 
 ---
 
@@ -37,7 +37,7 @@ for pick-up and delivery
 
 Pack: 1 kg / 400 g
 
-60 CZK / 30 CZK ≈ €2.50 / €1
+70 CZK / 35 CZK ≈ €3 / €1.50
 
 for pick-up and delivery
 
@@ -71,8 +71,8 @@ Pack: 1 kg
 - 52 CZK/kg · for a season at home, or for a canteen
 - Gluten-free vanilla pudding powder
 - 1 kg / 400 g
-- 60 CZK / 30 CZK ≈ €2.50 / €1
-- 60 CZK/kg · about 2.40 CZK per pudding (40 g)
+- 70 CZK / 35 CZK ≈ €3 / €1.50
+- 70 CZK/kg · about 2.80 CZK per pudding (40 g)
 - Dutch-process cocoa
 - 500 g
 - 270 CZK ≈ €11
