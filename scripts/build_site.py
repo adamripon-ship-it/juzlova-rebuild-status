@@ -62,7 +62,7 @@ def _load_dotenv():
 _load_dotenv()
 BASE = os.environ.get("SITE_BASE", "https://www.juzlova.cz").rstrip("/")
 TODAY = "2026-09-17"
-ASSET_VER = "20261031g"
+ASSET_VER = "20261227a"
 REVIEWS = load_reviews()
 
 LANGS = ["cs", "en", "de", "sk"]

@@ -763,8 +763,10 @@ footer.site .credit a:hover { color: var(--ink); }
 .price-tile-badge { font: 500 .7rem/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--grey); }
 .price-tile-name { margin: 0; font: 500 1.15rem/1.25 var(--serif); }
 .price-tile-pack { margin: 0; font-size: .88rem; color: var(--ink-soft); }
-.price-tile-amount { margin: .6rem 0 0; padding-top: .6rem; border-top: 1px solid var(--line); }
+.price-tile-amount { container-type: inline-size; margin: .6rem 0 0; padding-top: .6rem; border-top: 1px solid var(--line); }
 .price-num { font: 500 clamp(1.5rem, 3.5vw, 1.9rem)/1.2 var(--serif); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+/* two-pack prices ("70 CZK / 35 CZK") stay on one line; 13cqi scales to the tile */
+.price-num { white-space: nowrap; font-size: min(clamp(1.5rem, 3.5vw, 1.9rem), 13cqi); }
 .price-compare { margin: 2.6rem 0 1.2rem; padding: 1.6rem 1.25rem 1.4rem; border: 1px solid var(--line); border-radius: 22px; }
 .price-compare h2 { margin: 0 0 .7rem; }
 .price-compare .lead { margin: 0 0 1.4rem; font-size: 1rem; }

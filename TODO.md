@@ -62,7 +62,7 @@ How to use it:
 
 ## ✅ Done
 
-- [x] 2026-12-27: vanilla pudding price raised to 70 Kč (1 kg) and 35 Kč (400 g) everywhere, in all four languages ([#52](https://github.com/adamripon-ship-it/juzlova-rebuild-status/pull/52), Adam).
+- [x] 2026-12-27: vanilla pudding price raised to 70 Kč (1 kg) and 35 Kč (400 g) everywhere, in all four languages, and two-pack prices kept on one line ([#52](https://github.com/adamripon-ship-it/juzlova-rebuild-status/pull/52), Adam).
 - [x] 2026-10-31: pudding product data lists both packs, and the contact form records the visitor's channel only with analytics consent (dormant until GA is on). Replaces #28 (Adam).
 - [x] 2026-10-31: sitemap resubmitted in Google Search Console (Adam).
 - [x] 2026-10-31: hero button contrast raised to about 8:1 and phone numbers kept on one line, after a 116-page iOS Simulator audit (Adam).
