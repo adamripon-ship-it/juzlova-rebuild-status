@@ -29,7 +29,7 @@ Zavolat Jiřině a objednat Vše o pudingu
 
 Zavolat Jiřině a objednat Vše o cukru
 
-Bramborové knedlíky v prášku 5 kg / 250 Kč Chlupaté knedlíky v prášku 5 kg / 260 Kč Vanilkový puding bez lepku 1 kg / 60 Kč · 400 g / 30 Kč Kakao holandského typu 500 g / 270 Kč Vanilínový cukr 1 kg / 60 Kč Stejné ceny při vyzvednutí i rozvozu
+Bramborové knedlíky v prášku 5 kg / 250 Kč Chlupaté knedlíky v prášku 5 kg / 260 Kč Vanilkový puding bez lepku 1 kg / 70 Kč · 400 g / 35 Kč Kakao holandského typu 500 g / 270 Kč Vanilínový cukr 1 kg / 60 Kč Stejné ceny při vyzvednutí i rozvozu
 
 ### Pět směsí. Jedno místo výroby.
 
@@ -41,7 +41,7 @@ Mouka do knedlíkových směsí je z mlýna v Havlíčkově Brodě, 12 km od dí
 
 2004 rok, kdy jsme začali míchat
 
-Bramborové knedlíky v prášku 5 kg / 250 Kč Chlupaté knedlíky v prášku 5 kg / 260 Kč Vanilkový puding bez lepku 1 kg / 60 Kč · 400 g / 30 Kč Kakao holandského typu 500 g / 270 Kč Vanilínový cukr 1 kg / 60 Kč
+Bramborové knedlíky v prášku 5 kg / 250 Kč Chlupaté knedlíky v prášku 5 kg / 260 Kč Vanilkový puding bez lepku 1 kg / 70 Kč · 400 g / 35 Kč Kakao holandského typu 500 g / 270 Kč Vanilínový cukr 1 kg / 60 Kč
 
 12 km od dílny k mlýnu
 
@@ -53,7 +53,7 @@ Puding v kile, cukr v kile, knedlíky v pětikilovém pytli. Balíme jednoduše 
 
 - Bramborové knedlíky v prášku 5 kg 250 Kč
 - Chlupaté knedlíky v prášku 5 kg 260 Kč
-- Vanilkový puding bez lepku 1 kg 60 Kč 400 g 30 Kč
+- Vanilkový puding bez lepku 1 kg 70 Kč 400 g 35 Kč
 - Kakao holandského typu 500 g 270 Kč
 - Vanilínový cukr 1 kg 60 Kč
 

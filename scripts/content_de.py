@@ -215,7 +215,7 @@ LANG = {
         },
         "ceny": {
             "title": "Preisliste — Knödelmischung, Pudding, Kakao | Jůzlová",
-            "desc": "Knödelmischung 5 kg / 250 CZK, rohe Knödel 260 CZK, glutenfreier Pudding 60 CZK/kg, Kakao 270 CZK/500 g, Vanillinzucker 60 CZK/kg. Preise bei Abholung.",
+            "desc": "Knödelmischung 5 kg / 250 CZK, rohe Knödel 260 CZK, glutenfreier Pudding 70 CZK/kg, Kakao 270 CZK/500 g, Vanillinzucker 60 CZK/kg. Preise bei Abholung.",
             "nav": "Preisliste",
             "h1": "Preisliste: fünf Mischungen bei Abholung in Kochánov oder Humpolec",
             "sub": "Derselbe Preis für alle, die in der Werkstatt abholen oder sich nach Havlíčkův Brod oder Humpolec liefern lassen.",
@@ -322,12 +322,12 @@ LANG = {
         },
         "vanilkovy_pudink": {
             "name": "Glutenfreies Vanillepuddingpulver",
-            "h1": "Glutenfreies Vanillepuddingpulver im Kilo: Maisstärke für Pudding, Kuchenfüllung und Lebkuchen — etwa 25 Puddings für 60 CZK",
+            "h1": "Glutenfreies Vanillepuddingpulver im Kilo: Maisstärke für Pudding, Kuchenfüllung und Lebkuchen — etwa 25 Puddings für 70 CZK",
             "short": "Maisstärke enthält kein Gluten. Zubereitung wie bei jedem Puddingpulver; für Brandteigcreme, Birnenkuchen und Tassen-Lebkuchen.",
-            "price": "1 kg / 60 CZK · 400 g / 30 CZK",
-            "per_unit": "60 CZK/kg · etwa 2,40 CZK pro Pudding (40 g)",
-            "title": "Glutenfreies Vanillepuddingpulver 1 kg / 60 CZK | Jůzlová",
-            "desc": "Vanillepuddingpulver aus Maisstärke ohne Gluten. Ein Kilo ergibt rund 25 Puddings oder Creme für viele Windbeutel. 1 kg / 60 CZK, 400 g / 30 CZK.",
+            "price": "1 kg / 70 CZK · 400 g / 35 CZK",
+            "per_unit": "70 CZK/kg · etwa 2,80 CZK pro Pudding (40 g)",
+            "title": "Glutenfreies Vanillepuddingpulver 1 kg / 70 CZK | Jůzlová",
+            "desc": "Vanillepuddingpulver aus Maisstärke ohne Gluten. Ein Kilo ergibt rund 25 Puddings oder Creme für viele Windbeutel. 1 kg / 70 CZK, 400 g / 35 CZK.",
             "body": [
                 ("h2", "Warum glutenfrei"),
                 ("p", "Weizenstärke verwenden wir im Pudding nicht. Maisstärke enthält von Natur aus kein Gluten, daher eignet sich der Pudding auch für glutenfreie Ernährung."),
@@ -341,7 +341,7 @@ LANG = {
             ],
             "faq": [
                 ("Kann ich ihn 1:1 statt Puddingpulver aus dem Laden verwenden?", "Ja. Etwa 40 g auf 500 ml Milch."),
-                ("Hält sich der geöffnete Kilobeutel?", "Ja, trocken und gut verschlossen. Zum Ausprobieren gibt es die 400-g-Packung für 30 CZK."),
+                ("Hält sich der geöffnete Kilobeutel?", "Ja, trocken und gut verschlossen. Zum Ausprobieren gibt es die 400-g-Packung für 35 CZK."),
                 ("Gibt es eine Schokoladenvariante?", "Nein. Für Schokoladengeschmack rühren Sie unseren Kakao holländischer Art ein, den wir separat verkaufen."),
             ],
         },

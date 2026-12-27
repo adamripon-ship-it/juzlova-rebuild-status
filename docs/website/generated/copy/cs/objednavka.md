@@ -19,7 +19,7 @@ Jůzlová je malá rodinná dílna v Kochánově na Vysočině. Většina zákaz
 
 - Zavoláte nebo napíšete, které směsi a kolik balení chcete.
 - Domluvíme vyzvednutí v dílně nebo v Humpolci, nebo rozvoz do Humpolce a Havlíčkova Brodu.
-- Ceník 250 / 260 / 60 / 30 / 270 Kč platí v dílně.
+- Ceník 250 / 260 / 70 / 35 / 270 Kč platí v dílně.
 
 Do Humpolce a Havlíčkova Brodu zboží dovezeme.
 

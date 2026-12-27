@@ -13,7 +13,7 @@
 
 Asi 90 % zakázek je kolem dílny. Vyzvednutí v Kochánově 40, 582 53 je pro provozovny zdarma.
 
-Když je kuchyně v Kochánově, Herálci nebo v okolních vsích, nejjednodušší je přijet do dílny. Ceník domácností 250 / 260 / 60 / 30 / 270 Kč tu platí.
+Když je kuchyně v Kochánově, Herálci nebo v okolních vsích, nejjednodušší je přijet do dílny. Ceník domácností 250 / 260 / 70 / 35 / 270 Kč tu platí.
 
 Do Humpolce a Havlíčkova Brodu zboží dovezeme.
 

@@ -218,7 +218,7 @@ LANG = {
         },
         "ceny": {
             "title": "Ceník knedlíků v prášku, pudingu a kakaa od výrobce | Jůzlová",
-            "desc": "Bramborové knedlíky 5 kg 250 Kč, chlupaté 260 Kč, puding bez lepku 60 Kč/kg, kakao 270 Kč/500 g, vanilínový cukr 60 Kč/kg. Ceny platí při vyzvednutí.",
+            "desc": "Bramborové knedlíky 5 kg 250 Kč, chlupaté 260 Kč, puding bez lepku 70 Kč/kg, kakao 270 Kč/500 g, vanilínový cukr 60 Kč/kg. Ceny platí při vyzvednutí.",
             "nav": "Ceník",
             "h1": "Ceník: pět směsí, ceny při vyzvednutí v Kochánově nebo v Humpolci",
             "sub": "Stejná cena pro všechny, kteří si zboží vyzvednou v Kochánově nebo v Humpolci, nebo jimž ho dovezeme do Humpolce či Havlíčkova Brodu.",
@@ -325,12 +325,12 @@ LANG = {
         },
         "vanilkovy_pudink": {
             "name": "Vanilkový puding bez lepku",
-            "h1": "Vanilkový puding bez lepku v kile: kukuřičný škrob na krém, koláč i perník — asi 25 pudingů za 60 Kč",
+            "h1": "Vanilkový puding bez lepku v kile: kukuřičný škrob na krém, koláč i perník — asi 25 pudingů za 70 Kč",
             "short": "Základ je kukuřičný škrob, který lepek neobsahuje. Vaříte ho jako každý puding; do krému na věnečky, do hruškového koláče, do hrníčkového perníku.",
-            "price": "1 kg / 60 Kč · 400 g / 30 Kč",
-            "per_unit": "60 Kč/kg · zhruba 2,40 Kč na jeden puding (40 g)",
-            "title": "Vanilkový puding bez lepku, 1 kg / 60 Kč | Jůzlová",
-            "desc": "Vanilkový puding z kukuřičného škrobu bez lepku. Kilo vystačí asi na 25 pudingů nebo krém na věnečky a větrníky. 1 kg / 60 Kč, 400 g / 30 Kč, Kochánov a Humpolec.",
+            "price": "1 kg / 70 Kč · 400 g / 35 Kč",
+            "per_unit": "70 Kč/kg · zhruba 2,80 Kč na jeden puding (40 g)",
+            "title": "Vanilkový puding bez lepku, 1 kg / 70 Kč | Jůzlová",
+            "desc": "Vanilkový puding z kukuřičného škrobu bez lepku. Kilo vystačí asi na 25 pudingů nebo krém na věnečky a větrníky. 1 kg / 70 Kč, 400 g / 35 Kč, Kochánov a Humpolec.",
             "body": [
                 ("h2", "Proč bez lepku"),
                 ("p", "Pšeničný škrob v pudingu nepoužíváme. Kukuřičný škrob lepek přirozeně neobsahuje, proto se puding hodí i pro bezlepkovou dietu."),
@@ -344,7 +344,7 @@ LANG = {
             ],
             "faq": [
                 ("Lze puding použít místo pudingu z obchodu 1 : 1?", "Ano. Zhruba 40 g na 500 ml mléka."),
-                ("Vydrží otevřený kilový pytlík?", "Ano, v suchu a zavřený. Na první vyzkoušení je 400 g balení za 30 Kč."),
+                ("Vydrží otevřený kilový pytlík?", "Ano, v suchu a zavřený. Na první vyzkoušení je 400 g balení za 35 Kč."),
                 ("Vyrábíte i čokoládovou variantu?", "Ne. Čokoládovou chuť dáte vanilkovému pudingu kakaem holandského typu, které prodáváme samostatně."),
             ],
         },

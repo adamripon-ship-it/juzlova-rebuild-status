@@ -34,7 +34,7 @@
 | [Strapačky se zelím a slaninou — recept z chlupatých knedlíků](strapacky-se-zelim-a-slaninou-recept.md) | `/strapacky-se-zelim-a-slaninou-recept/` |
 | [Bramborovo-tvarohové knedlíky s jahodami — recept za 20 minut](tvarohove-knedliky-s-jahodami-recept.md) | `/tvarohove-knedliky-s-jahodami-recept/` |
 | [Vanilínový cukr 1 kg / 60 Kč — do těsta i na posyp \| Jůzlová](vanilinovy-cukr.md) | `/vanilinovy-cukr/` |
-| [Vanilkový puding bez lepku, 1 kg / 60 Kč \| Jůzlová](vanilkovy-puding-bez-lepku.md) | `/vanilkovy-puding-bez-lepku/` |
+| [Vanilkový puding bez lepku, 1 kg / 70 Kč \| Jůzlová](vanilkovy-puding-bez-lepku.md) | `/vanilkovy-puding-bez-lepku/` |
 | [Velkoobchod Kochánov — odběr v dílně \| Jůzlová](velkoobchod-kochanov.md) | `/velkoobchod-kochanov/` |
 | [Velkoobchod — Jůzlová — knedlíky v prášku](velkoobchod-vysocina.md) | `/velkoobchod-vysocina/` |
 | [Velkoobchod: knedlíky v prášku, puding, kakao \| Jůzlová](velkoobchod.md) | `/velkoobchod/` |

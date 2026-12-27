@@ -18,7 +18,7 @@ Kdo jede na Vysočinu — k Bernardu, na kopce Vysočiny, nebo jen přes Humpole
 ### Co si odvézt
 
 - 5 kg knedlíků 250 Kč nebo chlupatých 260 Kč — vydrží celou dovolenou
-- puding 60/30 Kč a kakao 270 Kč na chatu
+- puding 70/35 Kč a kakao 270 Kč na chatu
 
 Do Humpolce a Havlíčkova Brodu zboží dovezeme.
 
@@ -82,7 +82,7 @@ Ne. Vzorky a ochutnávky neděláme.
 
 *summary:* Platí ceník pro návštěvníky?
 
-Ano. 250 / 260 / 60 / 30 / 270 Kč při vyzvednutí.
+Ano. 250 / 260 / 70 / 35 / 270 Kč při vyzvednutí.
 
 *summary:* Umíte anglicky nebo německy na telefonu?
 

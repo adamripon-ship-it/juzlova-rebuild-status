@@ -19,7 +19,7 @@ Kraj Vysočina je náš domov. Asi 90 % zakázek je místních kolem Kochánova 
 
 - bramborové knedlíky v prášku 5 kg / 250 Kč
 - chlupaté knedlíky 5 kg / 260 Kč
-- vanilkový puding 60 Kč / 30 Kč, vanilínový cukr 60 Kč, kakao 270 Kč
+- vanilkový puding 70 Kč / 35 Kč, vanilínový cukr 60 Kč, kakao 270 Kč
 
 Do Humpolce a Havlíčkova Brodu zboží dovezeme.
 

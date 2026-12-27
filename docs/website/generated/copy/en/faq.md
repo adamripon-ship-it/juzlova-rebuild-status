@@ -25,7 +25,7 @@ At the workshop, Kochánov 40, 582 53, or in Humpolec near the Bernard brewery. 
 
 *summary:* Do you give samples or tastings?
 
-No. You order finished packs. For a first try, the pudding comes in a 400 g pack for 30 Kč (CZK).
+No. You order finished packs. For a first try, the pudding comes in a 400 g pack for 35 Kč (CZK).
 
 *summary:* Do I pay in advance or on collection?
 

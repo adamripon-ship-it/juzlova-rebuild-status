@@ -29,7 +29,7 @@ Zavolať Jiřine a objednať Všetko o pudingu
 
 Zavolať Jiřine a objednať Všetko o cukre
 
-Zemiakové knedle v prášku 5 kg / 250 Kč Chlpaté knedle v prášku 5 kg / 260 Kč Vanilkový puding bez lepku 1 kg / 60 Kč · 400 g / 30 Kč Kakao holandského typu 500 g / 270 Kč Vanilínový cukor 1 kg / 60 Kč Rovnaké ceny pri vyzdvihnutí aj rozvoze
+Zemiakové knedle v prášku 5 kg / 250 Kč Chlpaté knedle v prášku 5 kg / 260 Kč Vanilkový puding bez lepku 1 kg / 70 Kč · 400 g / 35 Kč Kakao holandského typu 500 g / 270 Kč Vanilínový cukor 1 kg / 60 Kč Rovnaké ceny pri vyzdvihnutí aj rozvoze
 
 ### Päť zmesí. Jedno miesto výroby.
 
@@ -41,7 +41,7 @@ Múka do knedľových zmesí je z mlyna v Havlíčkovom Brode, 12 km od dielne.
 
 2004 rok, keď sme začali miešať
 
-Zemiakové knedle v prášku 5 kg / 250 Kč Chlpaté knedle v prášku 5 kg / 260 Kč Vanilkový puding bez lepku 1 kg / 60 Kč · 400 g / 30 Kč Kakao holandského typu 500 g / 270 Kč Vanilínový cukor 1 kg / 60 Kč
+Zemiakové knedle v prášku 5 kg / 250 Kč Chlpaté knedle v prášku 5 kg / 260 Kč Vanilkový puding bez lepku 1 kg / 70 Kč · 400 g / 35 Kč Kakao holandského typu 500 g / 270 Kč Vanilínový cukor 1 kg / 60 Kč
 
 12 km od dielne k mlynu
 
@@ -53,7 +53,7 @@ Puding a cukor po kile, knedle v päťkilovom vreci. Balíme jednoducho a predá
 
 - Zemiakové knedle v prášku 5 kg 250 Kč
 - Chlpaté knedle v prášku 5 kg 260 Kč
-- Vanilkový puding bez lepku 1 kg 60 Kč 400 g 30 Kč
+- Vanilkový puding bez lepku 1 kg 70 Kč 400 g 35 Kč
 - Kakao holandského typu 500 g 270 Kč
 - Vanilínový cukor 1 kg 60 Kč
 

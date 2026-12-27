@@ -25,7 +25,7 @@ V dielni Kochánov 40, 582 53, alebo v Humpolci v okolí Pivovaru Bernard. Vždy
 
 *summary:* Dávate vzorky alebo ochutnávky?
 
-Nie. Objednávate hotové balenia. Na prvé vyskúšanie sa hodí puding v 400 g balení za 30 Kč.
+Nie. Objednávate hotové balenia. Na prvé vyskúšanie sa hodí puding v 400 g balení za 35 Kč.
 
 *summary:* Platím vopred, alebo pri prevzatí?
 

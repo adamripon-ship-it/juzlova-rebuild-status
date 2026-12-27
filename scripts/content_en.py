@@ -215,7 +215,7 @@ LANG = {
         },
         "ceny": {
             "title": "Price list — dumpling mix, pudding, cocoa | Jůzlová",
-            "desc": "Dumpling mix 5 kg 250 CZK, raw-potato mix 260 CZK, gluten-free pudding 60 CZK/kg, cocoa 270 CZK/500 g, vanilla sugar 60 CZK/kg. Collect in Kochánov.",
+            "desc": "Dumpling mix 5 kg 250 CZK, raw-potato mix 260 CZK, gluten-free pudding 70 CZK/kg, cocoa 270 CZK/500 g, vanilla sugar 60 CZK/kg. Collect in Kochánov.",
             "nav": "Prices",
             "h1": "Price list: five mixes, for pick-up in Kochánov or Humpolec",
             "sub": "The same price for everyone, whether you pick up in Kochánov or Humpolec, or we deliver to Humpolec or Havlíčkův Brod.",
@@ -322,12 +322,12 @@ LANG = {
         },
         "vanilkovy_pudink": {
             "name": "Gluten-free vanilla pudding powder",
-            "h1": "Gluten-free vanilla pudding powder by the kilo: corn starch for custard, cake fillings and gingerbread — about 25 puddings for 60 CZK",
+            "h1": "Gluten-free vanilla pudding powder by the kilo: corn starch for custard, cake fillings and gingerbread — about 25 puddings for 70 CZK",
             "short": "Corn starch contains no gluten. Cook it like any pudding, or use it in choux cream, pear cake or cup-measure gingerbread.",
-            "price": "1 kg / 60 CZK · 400 g / 30 CZK",
-            "per_unit": "60 CZK/kg · about 2.40 CZK per pudding (40 g)",
-            "title": "Gluten-free vanilla pudding powder 1 kg / 60 CZK | Jůzlová",
-            "desc": "Czech vanilla pudding powder made from corn starch, no gluten. One kilo makes about 25 puddings or cream for trays of choux. 1 kg / 60 CZK, 400 g / 30 CZK.",
+            "price": "1 kg / 70 CZK · 400 g / 35 CZK",
+            "per_unit": "70 CZK/kg · about 2.80 CZK per pudding (40 g)",
+            "title": "Gluten-free vanilla pudding powder 1 kg / 70 CZK | Jůzlová",
+            "desc": "Czech vanilla pudding powder made from corn starch, no gluten. One kilo makes about 25 puddings or cream for trays of choux. 1 kg / 70 CZK, 400 g / 35 CZK.",
             "body": [
                 ("h2", "Why it's gluten-free"),
                 ("p", "We use no wheat starch in the pudding. Corn starch naturally contains no gluten, so the pudding suits a gluten-free diet."),
@@ -341,7 +341,7 @@ LANG = {
             ],
             "faq": [
                 ("Can I use it 1:1 in place of a shop-bought pudding?", "Yes. About 40 g per 500 ml of milk."),
-                ("Does an opened kilo bag keep?", "Yes, if kept dry and sealed. For a first try, there is a 400 g pack for 30 CZK."),
+                ("Does an opened kilo bag keep?", "Yes, if kept dry and sealed. For a first try, there is a 400 g pack for 35 CZK."),
                 ("Do you make a chocolate version?", "No. For a chocolate taste, stir in our Dutch-process cocoa, sold separately."),
             ],
         },

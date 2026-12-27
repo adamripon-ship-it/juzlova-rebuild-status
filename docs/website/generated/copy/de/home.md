@@ -29,7 +29,7 @@ Jiřina anrufen und bestellen Alles zum Pudding
 
 Jiřina anrufen und bestellen Alles zum Zucker
 
-Kartoffelknödel-Mischung 5 kg / 250 CZK Rohe Kartoffelknödel-Mischung (chlupaté knedlíky) 5 kg / 260 CZK Glutenfreies Vanillepuddingpulver 1 kg / 60 CZK · 400 g / 30 CZK Kakaopulver holländischer Art 500 g / 270 CZK Vanillinzucker 1 kg / 60 CZK Gleiche Preise bei Abholung und Lieferung
+Kartoffelknödel-Mischung 5 kg / 250 CZK Rohe Kartoffelknödel-Mischung (chlupaté knedlíky) 5 kg / 260 CZK Glutenfreies Vanillepuddingpulver 1 kg / 70 CZK · 400 g / 35 CZK Kakaopulver holländischer Art 500 g / 270 CZK Vanillinzucker 1 kg / 60 CZK Gleiche Preise bei Abholung und Lieferung
 
 ### Fünf Mischungen. Eine Werkstatt.
 
@@ -41,7 +41,7 @@ Das Mehl in unseren Knödelmischungen stammt aus einer Mühle in Havlíčkův Br
 
 2004 Gründungsjahr der Werkstatt
 
-Kartoffelknödel-Mischung 5 kg / 250 CZK Rohe Kartoffelknödel-Mischung (chlupaté knedlíky) 5 kg / 260 CZK Glutenfreies Vanillepuddingpulver 1 kg / 60 CZK · 400 g / 30 CZK Kakaopulver holländischer Art 500 g / 270 CZK Vanillinzucker 1 kg / 60 CZK
+Kartoffelknödel-Mischung 5 kg / 250 CZK Rohe Kartoffelknödel-Mischung (chlupaté knedlíky) 5 kg / 260 CZK Glutenfreies Vanillepuddingpulver 1 kg / 70 CZK · 400 g / 35 CZK Kakaopulver holländischer Art 500 g / 270 CZK Vanillinzucker 1 kg / 60 CZK
 
 12 km von der Werkstatt zur Mühle
 
@@ -53,7 +53,7 @@ Pudding und Zucker im Kilobeutel, Knödelmischung im 5-kg-Beutel. Einfache Verpa
 
 - Kartoffelknödel-Mischung 5 kg 250 CZK ≈ 10,50 €
 - Rohe Kartoffelknödel-Mischung (chlupaté knedlíky) 5 kg 260 CZK ≈ 10,50 €
-- Glutenfreies Vanillepuddingpulver 1 kg 60 CZK ≈ 2,50 € 400 g 30 CZK ≈ 1 €
+- Glutenfreies Vanillepuddingpulver 1 kg 70 CZK ≈ 3 € 400 g 35 CZK ≈ 1,50 €
 - Kakaopulver holländischer Art 500 g 270 CZK ≈ 11 €
 - Vanillinzucker 1 kg 60 CZK ≈ 2,50 €
 
